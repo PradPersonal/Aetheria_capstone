@@ -1,0 +1,15 @@
+# Product Catalog Service
+apiVersion: v1
+kind: Service
+metadata:
+  name: np-capstone-project-b12-gr1
+  namespace: prad
+spec:
+  selector:
+    app: capstone-project-b12-gr1
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+      nodePort: 30080
+  type: NodePort
